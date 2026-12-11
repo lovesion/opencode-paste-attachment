@@ -1,0 +1,46 @@
+{
+  "name": "opencode-paste-attachment",
+  "version": "0.1.0",
+  "description": "Paste files copied in your file manager into the OpenCode TUI prompt as real attachments.",
+  "license": "MIT",
+  "author": "lovesion",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "tui",
+    "clipboard",
+    "paste",
+    "attachment",
+    "file-manager",
+    "wayland"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lovesion/opencode-paste-attachment.git"
+  },
+  "homepage": "https://github.com/lovesion/opencode-paste-attachment#readme",
+  "bugs": {
+    "url": "https://github.com/lovesion/opencode-paste-attachment/issues"
+  },
+  "engines": {
+    "opencode": ">=2.5.0"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.5.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.5.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
